@@ -1,0 +1,6 @@
+{
+  "name": "dev Glory",
+  "description": "Offline Free Fire Guild Glory Simulator with squad vs bots combat feed, configurable rate pacing, and automatic target cap stop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
